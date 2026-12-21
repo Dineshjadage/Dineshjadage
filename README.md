@@ -33,9 +33,9 @@ I enjoy building clean, responsive web applications and have hands-on experience
 
 | Project | Description | Tech | Status |
 | --- | --- | --- | --- |
-| **Hospital Management System** | Full-stack application for managing hospital operations | MERN | ✅ Done |
 | **Distributed Job Queue System** | Job queue that distributes tasks across workers over TCP | Python, Sockets | ✅ Done |
 | **Retail Billing System** | Desktop billing application | Python, Tkinter | ✅ Done |
+| **StreamX** | Video monitoring | SvelteKit , PostgreSQL | 🚧 Planned |
 | **Pre-Commitment Impact & Risk Prediction for Self-Evolving Multi-Agent Workflows** | Predicts the impact and risk of changes before they are committed in self-evolving multi-agent workflows | — | 🚧 Planned |
 
 > 🔗 Add a link to each project's repository in the table above.
