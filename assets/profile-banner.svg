@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="300" viewBox="0 0 1120 300" role="img" aria-labelledby="title desc">
+<title id="title">Dinesh Ashok Jadage</title><desc id="desc">Full-stack web developer and computer science student at PES University.</desc>
+<defs>
+  <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#07111f"/><stop offset="1" stop-color="#102b39"/></linearGradient>
+  <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0"><stop stop-color="#5eead4"/><stop offset="1" stop-color="#60a5fa"/></linearGradient>
+  <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse"><path d="M32 0H0V32" fill="none" stroke="#7dd3fc" stroke-opacity=".08"/></pattern>
+  <radialGradient id="glow"><stop stop-color="#14b8a6" stop-opacity=".25"/><stop offset="1" stop-color="#14b8a6" stop-opacity="0"/></radialGradient>
+  <clipPath id="clip"><rect x="0" y="0" width="1120" height="300" rx="20"/></clipPath>
+</defs>
+<g clip-path="url(#clip)">
+<rect width="1120" height="300" fill="url(#bg)"/>
+<rect width="1120" height="300" fill="url(#grid)"/>
+<ellipse cx="950" cy="142" rx="320" ry="250" fill="url(#glow)"/>
+<path d="M0 299H1120" stroke="url(#accent)" stroke-width="4"/>
+<path d="M58 54H112" stroke="url(#accent)" stroke-width="4" stroke-linecap="round"/>
+<text x="58" y="85" font-family="ui-monospace,Consolas,monospace" font-size="17" font-weight="600" letter-spacing="3" fill="#5eead4">HELLO, WORLD.</text>
+<text x="54" y="147" font-family="Arial,Helvetica,sans-serif" font-size="53" font-weight="700" letter-spacing="-1.5" fill="#f1f5f9">Dinesh Ashok Jadage</text>
+<text x="58" y="184" font-family="Arial,Helvetica,sans-serif" font-size="23" fill="#cbd5e1">Full-stack web developer</text>
+<text x="58" y="233" font-family="ui-monospace,Consolas,monospace" font-size="16" fill="#94a3b8">B.Tech CSE  /  PES University  /  2028</text>
+<g transform="translate(790 41)">
+<rect x="0" y="0" width="270" height="218" rx="14" fill="#0b1927" stroke="#295368" stroke-width="1.5"/>
+<path d="M0 37H270" stroke="#294155"/>
+<circle cx="19" cy="18" r="4" fill="#fb7185"/><circle cx="34" cy="18" r="4" fill="#fbbf24"/><circle cx="49" cy="18" r="4" fill="#5eead4"/>
+<text x="247" y="23" text-anchor="end" fill="#94a3b8" font-family="ui-monospace,Consolas,monospace" font-size="11">developer.ts</text>
+<g font-family="ui-monospace,Consolas,monospace" font-size="15">
+<text x="18" y="70" fill="#64748b">01</text><text x="49" y="70" fill="#c4b5fd">const</text><text x="100" y="70" fill="#e2e8f0">focus = [</text>
+<text x="18" y="96" fill="#64748b">02</text><text x="64" y="96" fill="#5eead4">"build",</text>
+<text x="18" y="122" fill="#64748b">03</text><text x="64" y="122" fill="#5eead4">"learn",</text>
+<text x="18" y="148" fill="#64748b">04</text><text x="64" y="148" fill="#5eead4">"improve"</text>
+<text x="18" y="174" fill="#64748b">05</text><text x="49" y="174" fill="#e2e8f0">];</text>
+</g>
+<path d="M18 192H252" stroke="#294155"/><circle cx="22" cy="204" r="3" fill="#5eead4"/><text x="32" y="208" fill="#94a3b8" font-family="ui-monospace,Consolas,monospace" font-size="10">ALWAYS LEARNING</text>
+</g></g></svg>
