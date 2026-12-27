@@ -1,58 +1,75 @@
-<h1 align="center">Hi, I'm Dinesh Ashok Jadage 👋</h1>
-
+<!-- Profile banner -->
 <p align="center">
-  Front-End & Full-Stack Web Developer · B.Tech CSE Student at PES University
+  <img src="./assets/profile-banner.svg" alt="Dinesh Ashok Jadage — Full-stack web developer, PES University" width="100%" />
 </p>
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/dinesh-jadage-b4ba5a320"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
-  <a href="https://github.com/Dineshjadage"><img src="https://img.shields.io/badge/GitHub-181717?style=flat&logo=github&logoColor=white" alt="GitHub"></a>
-  <a href="https://instagram.com/dinesh_jadage"><img src="https://img.shields.io/badge/Instagram-E4405F?style=flat&logo=instagram&logoColor=white" alt="Instagram"></a>
+  <a href="https://www.linkedin.com/in/dinesh-jadage-b4ba5a320"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-0B2435?style=for-the-badge&logo=linkedin&logoColor=5EEAD4"></a>
+  <a href="https://github.com/Dineshjadage?tab=repositories"><img alt="Repositories" src="https://img.shields.io/badge/Repositories-0B2435?style=for-the-badge&logo=github&logoColor=5EEAD4"></a>
+  <a href="https://instagram.com/dinesh_jadage"><img alt="Instagram" src="https://img.shields.io/badge/Instagram-0B2435?style=for-the-badge&logo=instagram&logoColor=5EEAD4"></a>
+</p>
+
+## About me
+
+I’m a B.Tech Computer Science Engineering student at **PES University (2025–2028)** in Bengaluru, India. I enjoy building responsive web applications, exploring backend architecture, and turning ideas into working software.
+
+- **Education:** Diploma in CSE, KLE Society’s CB Kore Polytechnic, Chikodi · 9.58 CGPA
+- **Experience:** Full-stack development at Pranaksh Technologies LLP and front-end mentorship at iStop Web Development
+- **Currently:** Building StreamX and exploring distributed systems, AI/ML, and data analytics
+- **Research interest:** Predicting the impact and risk of changes in self-evolving multi-agent workflows
+- **Open to:** Internships and software development collaborations
+
+## Featured projects
+
+| Project | What it does | Stack |
+| :--- | :--- | :--- |
+| [**StreamX**](https://github.com/Dineshjadage/StreamX) | Creator video platform with media processing and playback access controls — in development | SvelteKit, TypeScript, Express, PostgreSQL |
+| [**Distributed Job Queue**](https://github.com/Dineshjadage/Distributed-Job-Queue-Service) | TCP-based task scheduling with concurrent clients and workers | Python, TCP sockets, threading |
+| [**OS-Jackfruit**](https://github.com/Dineshjadage/OS-Jackfruit) | Team project implementing a Linux container runtime and kernel memory monitor | C, Linux |
+| [**SpendSmart**](https://github.com/Dineshjadage/expense-tracker-v2) | Expense tracker with budgeting, analytics, and CSV export | JavaScript, Bootstrap, Chart.js |
+| [**Retail Billing System**](https://github.com/Dineshjadage/billing-project) | Desktop billing, receipt printing, and email functionality | Python, Tkinter |
+
+## Technologies
+
+<p><strong>Languages</strong></p>
+<img src="https://skillicons.dev/icons?i=c,java,python,js,ts,php&theme=dark&perline=8" alt="C, Java, Python, JavaScript, TypeScript and PHP" />
+
+<p><strong>Frontend</strong></p>
+<img src="https://skillicons.dev/icons?i=html,css,react,nextjs,svelte,redux,bootstrap,jquery&theme=dark&perline=8" alt="HTML, CSS, React, Next.js, Svelte, Redux, Bootstrap and jQuery" />
+
+<p><strong>Backend and databases</strong></p>
+<img src="https://skillicons.dev/icons?i=nodejs,express,nestjs,spring,mongodb,mysql,postgres,prisma&theme=dark&perline=8" alt="Node.js, Express, NestJS, Spring, MongoDB, MySQL, PostgreSQL and Prisma" />
+
+<p><strong>Tools and platforms</strong></p>
+<img src="https://skillicons.dev/icons?i=git,github,linux,postman,jenkins,figma&theme=dark&perline=8" alt="Git, GitHub, Linux, Postman, Jenkins and Figma" />
+
+<details>
+  <summary>More tools and data skills</summary>
+
+  NumPy · Pandas · Matplotlib · Plotly · Chart.js · Jira · Canva
+</details>
+
+## GitHub activity
+
+<p align="center">
+  <a href="https://github.com/Dineshjadage?tab=repositories">
+    <img width="48%" src="https://github-readme-stats.vercel.app/api?username=Dineshjadage&amp;show_icons=true&amp;hide_border=true&amp;bg_color=0B1927&amp;title_color=5EEAD4&amp;icon_color=60A5FA&amp;text_color=CBD5E1" alt="GitHub statistics" />
+  </a>
+  <a href="https://github.com/Dineshjadage?tab=repositories">
+    <img width="40%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Dineshjadage&amp;layout=compact&amp;hide_border=true&amp;bg_color=0B1927&amp;title_color=5EEAD4&amp;text_color=CBD5E1" alt="Most used languages" />
+  </a>
+</p>
+
+<p align="center">
+  <a href="https://github.com/Dineshjadage">
+    <img width="88%" src="https://github-readme-activity-graph.vercel.app/graph?username=Dineshjadage&amp;bg_color=0B1927&amp;color=CBD5E1&amp;line=5EEAD4&amp;point=60A5FA&amp;area=true&amp;hide_border=true" alt="GitHub contribution activity graph" />
+  </a>
 </p>
 
 ---
 
-## 👨‍💻 About Me
-
-I'm a Computer Science Engineering student at **PES University** (B.Tech, 2025–2028), based in Bengaluru, Karnataka, India. I completed a Diploma in CSE at KLE Society's CB Kore Polytechnic, Chikodi, graduating with a **9.58 CGPA**.
-
-I enjoy building clean, responsive web applications and have hands-on experience through internships in full-stack and front-end development, including at **Pranaksh Technologies LLP** and the **iStop Web Development Front-End Mentorship**.
-
-## 🛠️ Tech Stack
-
-| Category | Technologies |
-| --- | --- |
-| **Languages** | ![C](https://img.shields.io/badge/C-00599C?style=flat&logo=c&logoColor=white) ![Java](https://img.shields.io/badge/Java-ED8B00?style=flat&logo=openjdk&logoColor=white) ![Python](https://img.shields.io/badge/Python-3670A0?style=flat&logo=python&logoColor=ffdd54) ![JavaScript](https://img.shields.io/badge/JavaScript-323330?style=flat&logo=javascript&logoColor=F7DF1E) ![TypeScript](https://img.shields.io/badge/TypeScript-007ACC?style=flat&logo=typescript&logoColor=white) ![PHP](https://img.shields.io/badge/PHP-777BB4?style=flat&logo=php&logoColor=white) |
-| **Front-End** | ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat&logo=html5&logoColor=white) ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat&logo=css3&logoColor=white) ![React](https://img.shields.io/badge/React-20232a?style=flat&logo=react&logoColor=61DAFB) ![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat&logo=next.js&logoColor=white) ![Redux](https://img.shields.io/badge/Redux-593d88?style=flat&logo=redux&logoColor=white) ![Bootstrap](https://img.shields.io/badge/Bootstrap-8511FA?style=flat&logo=bootstrap&logoColor=white) ![jQuery](https://img.shields.io/badge/jQuery-0769AD?style=flat&logo=jquery&logoColor=white) |
-| **Back-End** | ![Node.js](https://img.shields.io/badge/Node.js-6DA55F?style=flat&logo=node.js&logoColor=white) ![Express](https://img.shields.io/badge/Express-404d59?style=flat&logo=express&logoColor=white) ![NestJS](https://img.shields.io/badge/NestJS-E0234E?style=flat&logo=nestjs&logoColor=white) ![Spring](https://img.shields.io/badge/Spring-6DB33F?style=flat&logo=spring&logoColor=white) |
-| **Databases** | ![MongoDB](https://img.shields.io/badge/MongoDB-4ea94b?style=flat&logo=mongodb&logoColor=white) ![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat&logo=mysql&logoColor=white) |
-| **Data & Visualization** | ![NumPy](https://img.shields.io/badge/NumPy-013243?style=flat&logo=numpy&logoColor=white) ![Pandas](https://img.shields.io/badge/Pandas-150458?style=flat&logo=pandas&logoColor=white) ![Matplotlib](https://img.shields.io/badge/Matplotlib-ffffff?style=flat&logo=matplotlib&logoColor=black) ![Plotly](https://img.shields.io/badge/Plotly-3F4F75?style=flat&logo=plotly&logoColor=white) |
-| **Tools & Design** | ![Git](https://img.shields.io/badge/Git-F05033?style=flat&logo=git&logoColor=white) ![GitHub](https://img.shields.io/badge/GitHub-121011?style=flat&logo=github&logoColor=white) ![Postman](https://img.shields.io/badge/Postman-FF6C37?style=flat&logo=postman&logoColor=white) ![Jira](https://img.shields.io/badge/Jira-0A0FFF?style=flat&logo=jira&logoColor=white) ![Jenkins](https://img.shields.io/badge/Jenkins-2C5263?style=flat&logo=jenkins&logoColor=white) ![Figma](https://img.shields.io/badge/Figma-F24E1E?style=flat&logo=figma&logoColor=white) ![Canva](https://img.shields.io/badge/Canva-00C4CC?style=flat&logo=canva&logoColor=white) |
-
-## 🚀 Featured Projects
-
-| Project | Description | Tech | Status |
-| --- | --- | --- | --- |
-| **Distributed Job Queue System** | Job queue that distributes tasks across workers over TCP | Python, Sockets | ✅ Done |
-| **Retail Billing System** | Desktop billing application | Python, Tkinter | ✅ Done |
-| **StreamX** | Video monitoring | SvelteKit , PostgreSQL | 🚧 Planned |
-| **Pre-Commitment Impact & Risk Prediction for Self-Evolving Multi-Agent Workflows** | Predicts the impact and risk of changes before they are committed in self-evolving multi-agent workflows | — | 🚧 Planned |
-
-> 🔗 Add a link to each project's repository in the table above.
-
-## 📊 GitHub Stats
-
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=Dineshjadage&show_icons=true&hide_border=true&count_private=true" alt="GitHub stats" height="160">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Dineshjadage&layout=compact&hide_border=true" alt="Top languages" height="160">
+  <strong>Let's build something meaningful.</strong><br />
+  <a href="https://www.linkedin.com/in/dinesh-jadage-b4ba5a320">Connect with me on LinkedIn</a>
 </p>
 
-## 🎯 Currently
-
-- 🎓 Pursuing B.Tech in Computer Science Engineering at PES University
-- 🛠️ Building college projects and strengthening my full-stack skills
-- 🌱 Exploring AI/ML and data analytics
-
-## 📫 Let's Connect
-
-I'm open to internships, collaborations, and learning opportunities. Reach out on [LinkedIn](https://www.linkedin.com/in/dinesh-jadage-b4ba5a320).
